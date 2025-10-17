@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Mon Blog</title>
+    <link>https://https://www.mern.dj/</link>
+    <description>Derniers articles du blog</description>
+    <item>
+      <title>Titre de l’article</title>
+      <link>https://https://https://www.mern.dj/index.php/component/content/article/19-joomla/278-la-nouvelle-representante-residente-du-pnud-a-djibouti?Itemid=437//article1</link>
+      <description>Description de l’article</description>
+      <pubDate>Wed, 15 Oct 2025 12:00:00 GMT</pubDate>
+      <guid>https://monsite.com/article1</guid>
+    </item>
+    <!-- D’autres <item> ici -->
+  </channel>
+</rss>
